@@ -50,3 +50,10 @@ weather-app/
 ## License
 
 MIT
+
+
+## Future Improvements
+
+- Add weather forecast
+- Improve error handling
+- Add unit tests
